@@ -1,0 +1,45 @@
+================================================================================
+PROJETO FINAL — BANCO DE DADOS I (PostgreSQL)
+Sistema de Gestao de Obras
+Aluno: Luiz Gabriel de Souza Ferreira — Engenharia de Computacao (IFSP Birigui)
+Professor: Murilo Varges da Silva
+================================================================================
+
+1. AMBIENTE UTILIZADO
+- SGBD: PostgreSQL 19.0 (Windows x64, porta 5432)
+- Ferramentas clientes: pgAdmin 4 (Query Tool) e SQL Shell (psql)
+- Codificacao dos scripts: UTF-8
+
+2. CRIACAO E CONEXAO AO BANCO DE DADOS
+Via pgAdmin 4:
+  1) Clique com o botao direito em Databases -> Create -> Database...
+  2) Nome do banco: sistema_gestao_obras
+  3) Abra a Query Tool conectada ao banco sistema_gestao_obras.
+
+Via psql (terminal):
+  createdb -U postgres -p 5432 sistema_gestao_obras
+  psql -U postgres -p 5432 -d sistema_gestao_obras
+
+3. ORDEM PADRAO DE EXECUCAO
+  1) 01_estrutura.sql   -> Cria as 6 tabelas com PK, FK, NOT NULL, UNIQUE e CHECK.
+  2) 02_alteracoes.sql  -> Aplica os 3 ALTER TABLE (executar 1 unica vez apos 01).
+  3) 03_dados.sql       -> Insere a carga inicial de dados ficticios.
+  4) 04_consultas.sql   -> Executa as 12 consultas (Q01 a Q12) sobre a carga inicial.
+  5) 05_manipulacao.sql -> Executa 3 UPDATE e 3 DELETE com SELECT antes e depois.
+  6) 06_testes_integridade.sql -> Executar CADA bloco separadamente (4 rejeicoes).
+
+4. ESTADO DE REFERENCIA DAS CONSULTAS
+- Todas as 12 consultas de 04_consultas.sql devem ser executadas imediatamente
+  apos a carga inicial (sequencia 01 -> 02 -> 03), ANTES de rodar 05_manipulacao.sql,
+  pois o script 05 altera e remove registros para demonstracao de DML.
+
+5. COMO REINICIAR O AMBIENTE DE TESTES
+- Execute 99_limpeza.sql (script destrutivo opcional — remove todas as tabelas
+  na ordem inversa de dependencias) e rode novamente 01 -> 02 -> 03.
+
+6. CONTEUDO DESTA ENTREGA
+- relatorio.pdf             : Relatorio completo em formato ABNT com evidencias
+- diagramas/                : DER Conceitual e Modelo Logico (.brM3, .xml e .png)
+- 01_estrutura.sql .. 99_limpeza.sql : Scripts SQL executaveis no PostgreSQL
+- LEIA-ME.txt               : Este guia de execucao e reprodutibilidade
+================================================================================
