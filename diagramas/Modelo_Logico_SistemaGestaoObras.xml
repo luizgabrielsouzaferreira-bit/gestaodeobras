@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DIAGRAMA ID="1" TIPO="tpLogico" UniversalUnicID="51CA-A3-5CDF-C6-A038-50-87">
+<InfoDiagrama ID="1">
+<Versao Valor="3.2.0"/>
+<Autores/>
+<Observacao/>
+<Width Valor="4096"/>
+<Height Valor="4096"/>
+<Alinhamento_v Valor="50"/>
+<Alinhamento_h Valor="60"/>
+<Zoom Valor="100"/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<Localizacao Left="0" Top="0"/>
+<Realce Valor="false"/>
+<SeparatorSQL Valor=";"/>
+<Prefixo Valor=""/>
+</InfoDiagrama>
+<Texto ID="2">
+<Bounds Height="32" Left="430" Top="15" Width="780"/>
+<DisablePainted Valor="false"/>
+<Texto>Modelo Logico Relacional (PostgreSQL / brModelo) - Sistema de Gestao de Obras</Texto>
+<Observacao/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="16"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Titulo/>
+<PaintTitulo Valor="false"/>
+<Alinhamento Valor="0"/>
+<CentrarVertical Valor="false"/>
+<Tipo Valor="0"/>
+<BackColor Valor="255,255,255,255"/>
+<Sombra Valor="false"/>
+<CorSombra Valor="51,51,51,255"/>
+<Gradiente Valor="false"/>
+<GradienteStartColor Valor="0,0,0,255"/>
+<GradienteEndColor Valor="204,204,204,255"/>
+<GradientePinteDetalhe Valor="true"/>
+<GradienteCorDetalhe Valor="102,102,102,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="80"/>
+<Autosize Valor="false"/>
+<MovimentacaoManual Valor="false"/>
+</Texto>
+<Tabela ID="3">
+<Bounds Height="254" Left="520" Top="75" Width="290"/>
+<DisablePainted Valor="false"/>
+<Texto>gerentes</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Delimite Valor="true"/>
+<Roundrect Valor="22"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<CorBorda Valor="0,0,0,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<Autosize Valor="true"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<ShowDDL Valor="false"/>
+<ShowInPlain Valor="false"/>
+<MostrarConstraints Valor="true"/>
+<PlainIR Valor="true"/>
+<Campos>
+<Campo>
+<Texto>id_gerente</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>SERIAL PRIMARY KEY</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="true"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>nome</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>cpf</Texto>
+<Tipo>VARCHAR(14)</Tipo>
+<Complemento>NOT NULL UNIQUE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="true"/>
+</Campo>
+<Campo>
+<Texto>telefone</Texto>
+<Tipo>VARCHAR(20)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>email</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NOT NULL UNIQUE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="true"/>
+</Campo>
+<Campo>
+<Texto>senha_hash</Texto>
+<Tipo>VARCHAR(255)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>registro_profissional</Texto>
+<Tipo>VARCHAR(50)</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>anos_experiencia</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL DEFAULT 0</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+</Campos>
+<Constraints>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="0"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[0]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="1"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1, -1]" CamposOrigem="[2, 4]" ID="-1,-1"/>
+</Constraint>
+</Constraints>
+</Tabela>
+<Tabela ID="4">
+<Bounds Height="323" Left="1070" Top="75" Width="290"/>
+<DisablePainted Valor="false"/>
+<Texto>operarios</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Delimite Valor="true"/>
+<Roundrect Valor="22"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<CorBorda Valor="0,0,0,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<Autosize Valor="true"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<ShowDDL Valor="false"/>
+<ShowInPlain Valor="false"/>
+<MostrarConstraints Valor="true"/>
+<PlainIR Valor="true"/>
+<Campos>
+<Campo>
+<Texto>id_operario</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>SERIAL PRIMARY KEY</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="true"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>gerente_id</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="true"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>nome</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>cpf</Texto>
+<Tipo>VARCHAR(14)</Tipo>
+<Complemento>NOT NULL UNIQUE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="true"/>
+</Campo>
+<Campo>
+<Texto>telefone</Texto>
+<Tipo>VARCHAR(20)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>funcao</Texto>
+<Tipo>VARCHAR(60)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>especialidade</Texto>
+<Tipo>VARCHAR(80)</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_diaria</Texto>
+<Tipo>NUMERIC(10,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>chave_pix</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>disponivel</Texto>
+<Tipo>BOOLEAN</Tipo>
+<Complemento>NOT NULL DEFAULT TRUE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>fixo</Texto>
+<Tipo>BOOLEAN</Tipo>
+<Complemento>NOT NULL DEFAULT FALSE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+</Campos>
+<Constraints>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="0"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[0]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="1"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[3]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="2"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="9"/>
+<ConstraintOrigem CamposDestino="[1]" CamposOrigem="[0]" ID="3,0">IR chave primária</ConstraintOrigem>
+</Constraint>
+</Constraints>
+</Tabela>
+<Tabela ID="5">
+<Bounds Height="208" Left="60" Top="440" Width="280"/>
+<DisablePainted Valor="false"/>
+<Texto>clientes</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Delimite Valor="true"/>
+<Roundrect Valor="22"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<CorBorda Valor="0,0,0,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<Autosize Valor="true"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<ShowDDL Valor="false"/>
+<ShowInPlain Valor="false"/>
+<MostrarConstraints Valor="true"/>
+<PlainIR Valor="true"/>
+<Campos>
+<Campo>
+<Texto>id_cliente</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>SERIAL PRIMARY KEY</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="true"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>nome</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>cpf</Texto>
+<Tipo>VARCHAR(14)</Tipo>
+<Complemento>NOT NULL UNIQUE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="true"/>
+</Campo>
+<Campo>
+<Texto>telefone</Texto>
+<Tipo>VARCHAR(20)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>endereco</Texto>
+<Tipo>VARCHAR(200)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>observacoes</Texto>
+<Tipo>TEXT</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+</Campos>
+<Constraints>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="0"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[0]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="1"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[2]" ID="-1,-1"/>
+</Constraint>
+</Constraints>
+</Tabela>
+<Tabela ID="6">
+<Bounds Height="576" Left="500" Top="395" Width="330"/>
+<DisablePainted Valor="false"/>
+<Texto>obras</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Delimite Valor="true"/>
+<Roundrect Valor="22"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="22,160,133,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<CorBorda Valor="0,0,0,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<Autosize Valor="true"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="22,160,133,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<ShowDDL Valor="false"/>
+<ShowInPlain Valor="false"/>
+<MostrarConstraints Valor="true"/>
+<PlainIR Valor="true"/>
+<Campos>
+<Campo>
+<Texto>id_obra</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>SERIAL PRIMARY KEY</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="true"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>gerente_id</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="true"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>cliente_id</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="true"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>titulo</Texto>
+<Tipo>VARCHAR(150)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>tipo_obra</Texto>
+<Tipo>VARCHAR(60)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>endereco_obra</Texto>
+<Tipo>VARCHAR(200)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>metragem_m2</Texto>
+<Tipo>NUMERIC(10,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>exigencias_cliente</Texto>
+<Tipo>TEXT</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>prioridade</Texto>
+<Tipo>VARCHAR(10)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>fase_atual</Texto>
+<Tipo>VARCHAR(80)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>pendencias</Texto>
+<Tipo>TEXT</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>status</Texto>
+<Tipo>VARCHAR(20)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>tempo_estimado_dias</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>tempo_real_dias</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>data_inicio</Texto>
+<Tipo>DATE</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>data_fim_real</Texto>
+<Tipo>DATE</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_mao_de_obra_estimado</Texto>
+<Tipo>NUMERIC(12,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_materiais_estimado</Texto>
+<Tipo>NUMERIC(12,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>orcamento_aprovado</Texto>
+<Tipo>BOOLEAN</Tipo>
+<Complemento>NOT NULL DEFAULT FALSE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>fornecedor_principal</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_repassado_cliente</Texto>
+<Tipo>NUMERIC(12,2)</Tipo>
+<Complemento>NOT NULL DEFAULT 0</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>custo_total_real</Texto>
+<Tipo>NUMERIC(12,2)</Tipo>
+<Complemento>NOT NULL DEFAULT 0</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+</Campos>
+<Constraints>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="0"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[0]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="2"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="12"/>
+<ConstraintOrigem CamposDestino="[1]" CamposOrigem="[0]" ID="3,0">IR chave primária</ConstraintOrigem>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="2"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="15"/>
+<ConstraintOrigem CamposDestino="[2]" CamposOrigem="[0]" ID="5,0">IR chave primária</ConstraintOrigem>
+</Constraint>
+</Constraints>
+</Tabela>
+<Tabela ID="7">
+<Bounds Height="323" Left="1060" Top="465" Width="310"/>
+<DisablePainted Valor="false"/>
+<Texto>registros_diarias</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Delimite Valor="true"/>
+<Roundrect Valor="22"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="22,160,133,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<CorBorda Valor="0,0,0,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<Autosize Valor="true"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="22,160,133,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<ShowDDL Valor="false"/>
+<ShowInPlain Valor="false"/>
+<MostrarConstraints Valor="true"/>
+<PlainIR Valor="true"/>
+<Campos>
+<Campo>
+<Texto>id_registro_diaria</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>SERIAL PRIMARY KEY</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="true"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>obra_id</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="true"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>operario_id</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="true"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>data_inicio_periodo</Texto>
+<Tipo>DATE</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>data_fim_periodo</Texto>
+<Tipo>DATE</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>dias_trabalhados</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_diaria_aplicado</Texto>
+<Tipo>NUMERIC(10,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>periodicidade</Texto>
+<Tipo>VARCHAR(15)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_total</Texto>
+<Tipo>NUMERIC(12,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>pago</Texto>
+<Tipo>BOOLEAN</Tipo>
+<Complemento>NOT NULL DEFAULT FALSE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>data_pagamento</Texto>
+<Tipo>DATE</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+</Campos>
+<Constraints>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="0"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[0]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="2"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="18"/>
+<ConstraintOrigem CamposDestino="[1]" CamposOrigem="[0]" ID="6,0">IR chave primária</ConstraintOrigem>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="2"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="21"/>
+<ConstraintOrigem CamposDestino="[2]" CamposOrigem="[0]" ID="4,0">IR chave primária</ConstraintOrigem>
+</Constraint>
+</Constraints>
+</Tabela>
+<Tabela ID="8">
+<Bounds Height="323" Left="60" Top="770" Width="300"/>
+<DisablePainted Valor="false"/>
+<Texto>materiais_obra</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Delimite Valor="true"/>
+<Roundrect Valor="22"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<CorBorda Valor="0,0,0,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<Autosize Valor="true"/>
+<Gradiente Valor="true"/>
+<GradienteStartColor Valor="46,134,193,255"/>
+<GradienteEndColor Valor="255,255,255,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="25"/>
+<ShowDDL Valor="false"/>
+<ShowInPlain Valor="false"/>
+<MostrarConstraints Valor="true"/>
+<PlainIR Valor="true"/>
+<Campos>
+<Campo>
+<Texto>id_material_obra</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>SERIAL PRIMARY KEY</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="true"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>obra_id</Texto>
+<Tipo>INTEGER</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="true"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>descricao_item</Texto>
+<Tipo>VARCHAR(150)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>quantidade</Texto>
+<Tipo>NUMERIC(10,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>unidade_medida</Texto>
+<Tipo>VARCHAR(20)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>valor_total</Texto>
+<Tipo>NUMERIC(12,2)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>nome_fornecedor</Texto>
+<Tipo>VARCHAR(120)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>contato_fornecedor</Texto>
+<Tipo>VARCHAR(60)</Tipo>
+<Complemento>NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>comprado_por</Texto>
+<Tipo>VARCHAR(20)</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>data_compra</Texto>
+<Tipo>DATE</Tipo>
+<Complemento>NOT NULL</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+<Campo>
+<Texto>entregue</Texto>
+<Tipo>BOOLEAN</Tipo>
+<Complemento>NOT NULL DEFAULT FALSE</Complemento>
+<Dicionario/>
+<Observacao/>
+<Key Valor="false"/>
+<Fkey Valor="false"/>
+<Unique Valor="false"/>
+</Campo>
+</Campos>
+<Constraints>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="0"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="-1"/>
+<ConstraintOrigem CamposDestino="[-1]" CamposOrigem="[0]" ID="-1,-1"/>
+</Constraint>
+<Constraint>
+<Nome Valor=""/>
+<Nomeada Valor="false"/>
+<Tipo Valor="2"/>
+<Dicionario/>
+<Observacao/>
+<DdlOnUpdate/>
+<DdlOnDelete/>
+<LigacaoParaOrigem ID="24"/>
+<ConstraintOrigem CamposDestino="[1]" CamposOrigem="[0]" ID="6,0">IR chave primária</ConstraintOrigem>
+</Constraint>
+</Constraints>
+</Tabela>
+<LogicoLinha ID="9">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="true"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<SetaAutomatica Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="3" PontaB="4"/>
+<Pontos>
+<Ponto Left="807" Top="182"/>
+<Ponto Left="937" Top="182"/>
+<Ponto Left="937" Top="182"/>
+<Ponto Left="1066" Top="182"/>
+</Pontos>
+<LogicoCardinalidade ID="10">
+<Bounds Height="100" Left="817" Top="84" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_1</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+<LogicoCardinalidade ID="11">
+<Bounds Height="100" Left="912" Top="84" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_2</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+</LogicoLinha>
+<LogicoLinha ID="12">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="true"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<SetaAutomatica Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="3" PontaB="6"/>
+<Pontos>
+<Ponto Left="662" Top="326"/>
+<Ponto Left="662" Top="359"/>
+<Ponto Left="662" Top="359"/>
+<Ponto Left="662" Top="391"/>
+</Pontos>
+<LogicoCardinalidade ID="13">
+<Bounds Height="100" Left="514" Top="336" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_3</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+<LogicoCardinalidade ID="14">
+<Bounds Height="100" Left="514" Top="287" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_4</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+</LogicoLinha>
+<LogicoLinha ID="15">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="true"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<SetaAutomatica Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="5" PontaB="6"/>
+<Pontos>
+<Ponto Left="337" Top="537"/>
+<Ponto Left="417" Top="537"/>
+<Ponto Left="417" Top="537"/>
+<Ponto Left="496" Top="537"/>
+</Pontos>
+<LogicoCardinalidade ID="16">
+<Bounds Height="100" Left="347" Top="439" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_5</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+<LogicoCardinalidade ID="17">
+<Bounds Height="100" Left="342" Top="439" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_6</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+</LogicoLinha>
+<LogicoLinha ID="18">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="true"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<SetaAutomatica Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="6" PontaB="7"/>
+<Pontos>
+<Ponto Left="827" Top="617"/>
+<Ponto Left="942" Top="617"/>
+<Ponto Left="942" Top="617"/>
+<Ponto Left="1056" Top="617"/>
+</Pontos>
+<LogicoCardinalidade ID="19">
+<Bounds Height="100" Left="837" Top="519" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_7</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+<LogicoCardinalidade ID="20">
+<Bounds Height="100" Left="902" Top="519" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_8</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+</LogicoLinha>
+<LogicoLinha ID="21">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="true"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<SetaAutomatica Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="4" PontaB="7"/>
+<Pontos>
+<Ponto Left="1212" Top="395"/>
+<Ponto Left="1212" Top="428"/>
+<Ponto Left="1212" Top="428"/>
+<Ponto Left="1212" Top="461"/>
+</Pontos>
+<LogicoCardinalidade ID="22">
+<Bounds Height="100" Left="1064" Top="405" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_9</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+<LogicoCardinalidade ID="23">
+<Bounds Height="100" Left="1064" Top="357" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_10</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+</LogicoLinha>
+<LogicoLinha ID="24">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="true"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<SetaAutomatica Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="6" PontaB="8"/>
+<Pontos>
+<Ponto Left="496" Top="877"/>
+<Ponto Left="427" Top="877"/>
+<Ponto Left="427" Top="877"/>
+<Ponto Left="357" Top="877"/>
+</Pontos>
+<LogicoCardinalidade ID="25">
+<Bounds Height="100" Left="342" Top="779" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_11</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+<LogicoCardinalidade ID="26">
+<Bounds Height="100" Left="367" Top="779" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_12</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+</LogicoCardinalidade>
+</LogicoLinha>
+<Texto ID="27">
+<Bounds Height="145" Left="940" Top="880" Width="480"/>
+<DisablePainted Valor="false"/>
+<Texto>LEGENDA (Modelo Logico Relacional - PostgreSQL / 3FN)
+  - Chave preta: PK (Chave Primaria - SERIAL / INTEGER)
+  - Chave verde/amarela: FK (Chave Estrangeira - Integridade Referencial)
+  - Chave azul (UK): UNIQUE (cpf em gerentes/clientes/operarios; email em gerentes)
+  - registros_diarias: Tabela associativa que resolve o N:N entre obras e operarios
+  - Regras ON DELETE: CASCADE em obras-&gt;diarias/materiais | RESTRICT em clientes/operarios</Texto>
+<Observacao/>
+<Fonte Estilo="0" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="44,62,80,255"/>
+<Ancorado Valor="false"/>
+<Titulo/>
+<PaintTitulo Valor="false"/>
+<Alinhamento Valor="0"/>
+<CentrarVertical Valor="false"/>
+<Tipo Valor="2"/>
+<BackColor Valor="244,246,247,255"/>
+<Sombra Valor="false"/>
+<CorSombra Valor="51,51,51,255"/>
+<Gradiente Valor="false"/>
+<GradienteStartColor Valor="0,0,0,255"/>
+<GradienteEndColor Valor="204,204,204,255"/>
+<GradientePinteDetalhe Valor="true"/>
+<GradienteCorDetalhe Valor="102,102,102,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="80"/>
+<Autosize Valor="false"/>
+<MovimentacaoManual Valor="false"/>
+</Texto>
+</DIAGRAMA>

@@ -1,0 +1,2923 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DIAGRAMA ID="1" TIPO="tpConceitual" UniversalUnicID="ED30-2E-3668-A5-1973-7-24">
+<InfoDiagrama ID="1">
+<Versao Valor="3.2.0"/>
+<Autores/>
+<Observacao/>
+<Width Valor="4096"/>
+<Height Valor="4096"/>
+<Alinhamento_v Valor="50"/>
+<Alinhamento_h Valor="60"/>
+<Zoom Valor="100"/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<Localizacao Left="0" Top="0"/>
+<Realce Valor="false"/>
+</InfoDiagrama>
+<Texto ID="2">
+<Bounds Height="32" Left="560" Top="15" Width="760"/>
+<DisablePainted Valor="false"/>
+<Texto>DER Conceitual (Notacao Peter Chen / brModelo) - Sistema de Gestao de Obras</Texto>
+<Observacao/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="16"/>
+<ForeColor Valor="27,38,49,255"/>
+<Ancorado Valor="false"/>
+<Titulo/>
+<PaintTitulo Valor="false"/>
+<Alinhamento Valor="0"/>
+<CentrarVertical Valor="false"/>
+<Tipo Valor="0"/>
+<BackColor Valor="255,255,255,255"/>
+<Sombra Valor="false"/>
+<CorSombra Valor="51,51,51,255"/>
+<Gradiente Valor="false"/>
+<GradienteStartColor Valor="0,0,0,255"/>
+<GradienteEndColor Valor="204,204,204,255"/>
+<GradientePinteDetalhe Valor="true"/>
+<GradienteCorDetalhe Valor="102,102,102,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="80"/>
+<Autosize Valor="false"/>
+<MovimentacaoManual Valor="false"/>
+</Texto>
+<Entidade ID="3">
+<Bounds Height="60" Left="760" Top="185" Width="160"/>
+<DisablePainted Valor="false"/>
+<Texto>GERENTE</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="12"/>
+<ForeColor Valor="27,58,92,255"/>
+<Ancorado Valor="false"/>
+<AtributosOcultos Valor=""/>
+</Entidade>
+<Entidade ID="4">
+<Bounds Height="60" Left="1420" Top="185" Width="160"/>
+<DisablePainted Valor="false"/>
+<Texto>OPERARIO</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="12"/>
+<ForeColor Valor="27,58,92,255"/>
+<Ancorado Valor="false"/>
+<AtributosOcultos Valor=""/>
+</Entidade>
+<Entidade ID="5">
+<Bounds Height="60" Left="240" Top="565" Width="160"/>
+<DisablePainted Valor="false"/>
+<Texto>CLIENTE</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="12"/>
+<ForeColor Valor="27,58,92,255"/>
+<Ancorado Valor="false"/>
+<AtributosOcultos Valor=""/>
+</Entidade>
+<Entidade ID="6">
+<Bounds Height="60" Left="760" Top="565" Width="160"/>
+<DisablePainted Valor="false"/>
+<Texto>OBRA</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="12"/>
+<ForeColor Valor="14,98,81,255"/>
+<Ancorado Valor="false"/>
+<AtributosOcultos Valor=""/>
+</Entidade>
+<Entidade ID="7">
+<Bounds Height="60" Left="750" Top="1020" Width="180"/>
+<DisablePainted Valor="false"/>
+<Texto>MATERIAL_OBRA</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="12"/>
+<ForeColor Valor="27,58,92,255"/>
+<Ancorado Valor="false"/>
+<AtributosOcultos Valor=""/>
+</Entidade>
+<Relacionamento ID="8">
+<Bounds Height="50" Left="1085" Top="190" Width="165"/>
+<DisablePainted Valor="false"/>
+<Texto>mantem_equipe</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="125,102,8,255"/>
+<Ancorado Valor="false"/>
+</Relacionamento>
+<Relacionamento ID="9">
+<Bounds Height="50" Left="770" Top="380" Width="140"/>
+<DisablePainted Valor="false"/>
+<Texto>gerencia</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="125,102,8,255"/>
+<Ancorado Valor="false"/>
+</Relacionamento>
+<Relacionamento ID="10">
+<Bounds Height="50" Left="505" Top="570" Width="140"/>
+<DisablePainted Valor="false"/>
+<Texto>contrata</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="125,102,8,255"/>
+<Ancorado Valor="false"/>
+</Relacionamento>
+<Relacionamento ID="11">
+<Bounds Height="50" Left="770" Top="800" Width="140"/>
+<DisablePainted Valor="false"/>
+<Texto>consome</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="125,102,8,255"/>
+<Ancorado Valor="false"/>
+</Relacionamento>
+<EntidadeAssociativa ID="13">
+<Bounds Height="120" Left="1380" Top="535" Width="240"/>
+<DisablePainted Valor="false"/>
+<Texto>REGISTRO_DIARIA</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="14,98,81,255"/>
+<Ancorado Valor="false"/>
+<AtributosOcultos Valor=""/>
+<Relacionamento ID="12">
+<DisablePainted Valor="false"/>
+<Texto>trabalha_em</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="125,102,8,255"/>
+<Ancorado Valor="false"/>
+</Relacionamento>
+</EntidadeAssociativa>
+<Ligacao ID="14">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="8" PontaB="3"/>
+<Pontos>
+<Ponto Left="1082" Top="212"/>
+<Ponto Left="999" Top="212"/>
+<Ponto Left="999" Top="212"/>
+<Ponto Left="917" Top="212"/>
+</Pontos>
+<Cardinalidade ID="15">
+<Bounds Height="100" Left="927" Top="114" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_1</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="16">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="4" PontaB="8"/>
+<Pontos>
+<Ponto Left="1416" Top="212"/>
+<Ponto Left="1332" Top="212"/>
+<Ponto Left="1332" Top="212"/>
+<Ponto Left="1247" Top="212"/>
+</Pontos>
+<Cardinalidade ID="17">
+<Bounds Height="100" Left="1262" Top="114" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_2</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="18">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="9" PontaB="3"/>
+<Pontos>
+<Ponto Left="837" Top="377"/>
+<Ponto Left="837" Top="309"/>
+<Ponto Left="837" Top="309"/>
+<Ponto Left="837" Top="242"/>
+</Pontos>
+<Cardinalidade ID="19">
+<Bounds Height="100" Left="689" Top="252" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_3</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="20">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="6" PontaB="9"/>
+<Pontos>
+<Ponto Left="837" Top="561"/>
+<Ponto Left="837" Top="494"/>
+<Ponto Left="837" Top="494"/>
+<Ponto Left="837" Top="427"/>
+</Pontos>
+<Cardinalidade ID="21">
+<Bounds Height="100" Left="689" Top="457" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_4</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="22">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="10" PontaB="5"/>
+<Pontos>
+<Ponto Left="502" Top="592"/>
+<Ponto Left="449" Top="592"/>
+<Ponto Left="449" Top="592"/>
+<Ponto Left="397" Top="592"/>
+</Pontos>
+<Cardinalidade ID="23">
+<Bounds Height="100" Left="407" Top="494" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_5</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="24">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="6" PontaB="10"/>
+<Pontos>
+<Ponto Left="756" Top="592"/>
+<Ponto Left="699" Top="592"/>
+<Ponto Left="699" Top="592"/>
+<Ponto Left="642" Top="592"/>
+</Pontos>
+<Cardinalidade ID="25">
+<Bounds Height="100" Left="602" Top="494" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_6</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="26">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="12" PontaB="6"/>
+<Pontos>
+<Ponto Left="1385" Top="596"/>
+<Ponto Left="1147" Top="596"/>
+<Ponto Left="1147" Top="596"/>
+<Ponto Left="917" Top="596"/>
+</Pontos>
+<Cardinalidade ID="27">
+<Bounds Height="100" Left="928" Top="577" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_7</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="28">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="12" PontaB="4"/>
+<Pontos>
+<Ponto Left="1496" Top="550"/>
+<Ponto Left="1496" Top="387"/>
+<Ponto Left="1497" Top="387"/>
+<Ponto Left="1497" Top="242"/>
+</Pontos>
+<Cardinalidade ID="29">
+<Bounds Height="100" Left="1508" Top="251" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_8</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="30">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="11" PontaB="6"/>
+<Pontos>
+<Ponto Left="837" Top="797"/>
+<Ponto Left="837" Top="709"/>
+<Ponto Left="837" Top="709"/>
+<Ponto Left="837" Top="622"/>
+</Pontos>
+<Cardinalidade ID="31">
+<Bounds Height="100" Left="689" Top="632" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_9</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="0"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Ligacao ID="32">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="true"/>
+<ForeColor Valor="44,62,80,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="7" PontaB="11"/>
+<Pontos>
+<Ponto Left="837" Top="1016"/>
+<Ponto Left="837" Top="932"/>
+<Ponto Left="837" Top="932"/>
+<Ponto Left="837" Top="847"/>
+</Pontos>
+<Cardinalidade ID="33">
+<Bounds Height="100" Left="689" Top="912" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>Cardinalidade_10</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="146,43,33,255"/>
+<Ancorado Valor="false"/>
+<TamanhoAutmatico Valor="true"/>
+<Card Valor="3"/>
+<MovimentacaoManual Valor="false"/>
+<Papel Valor=""/>
+</Cardinalidade>
+</Ligacao>
+<Atributo ID="34">
+<Bounds Height="16" Left="619" Top="90" Width="89"/>
+<DisablePainted Valor="false"/>
+<Texto>id_gerente</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="true"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="35">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="34" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="95"/>
+<Ponto Left="731" Top="95"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="36">
+<Bounds Height="16" Left="648" Top="114" Width="60"/>
+<DisablePainted Valor="false"/>
+<Texto>nome</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="37">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="36" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="119"/>
+<Ponto Left="731" Top="119"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="38">
+<Bounds Height="16" Left="635" Top="138" Width="73"/>
+<DisablePainted Valor="false"/>
+<Texto>cpf (UK)</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="39">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="38" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="143"/>
+<Ponto Left="731" Top="143"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="40">
+<Bounds Height="16" Left="634" Top="162" Width="74"/>
+<DisablePainted Valor="false"/>
+<Texto>telefone</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="41">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="40" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="167"/>
+<Ponto Left="731" Top="167"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="42">
+<Bounds Height="16" Left="622" Top="186" Width="86"/>
+<DisablePainted Valor="false"/>
+<Texto>email (UK)</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="43">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="42" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="191"/>
+<Ponto Left="731" Top="191"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="44">
+<Bounds Height="16" Left="610" Top="210" Width="98"/>
+<DisablePainted Valor="false"/>
+<Texto>senha_hash</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="45">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="44" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="215"/>
+<Ponto Left="731" Top="215"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="46">
+<Bounds Height="16" Left="561" Top="234" Width="147"/>
+<DisablePainted Valor="false"/>
+<Texto>registro_profissional</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="47">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="46" PontaB="-1"/>
+<Pontos>
+<Ponto Left="705" Top="239"/>
+<Ponto Left="731" Top="239"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="759" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="48">
+<Bounds Height="16" Left="578" Top="258" Width="130"/>
+<DisablePainted Valor="false"/>
+<Texto>anos_experiencia</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="49">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="-1" PontaB="3"/>
+<Pontos>
+<Ponto Left="703" Top="263"/>
+<Ponto Left="731" Top="263"/>
+<Ponto Left="731" Top="212"/>
+<Ponto Left="756" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="50">
+<Bounds Height="16" Left="1632" Top="70" Width="93"/>
+<DisablePainted Valor="false"/>
+<Texto>id_operario</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="true"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="51">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="50" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="75"/>
+<Ponto Left="1603" Top="75"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="52">
+<Bounds Height="16" Left="1632" Top="94" Width="60"/>
+<DisablePainted Valor="false"/>
+<Texto>nome</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="53">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="52" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="99"/>
+<Ponto Left="1603" Top="99"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="54">
+<Bounds Height="16" Left="1632" Top="118" Width="73"/>
+<DisablePainted Valor="false"/>
+<Texto>cpf (UK)</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="55">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="54" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="123"/>
+<Ponto Left="1603" Top="123"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="56">
+<Bounds Height="16" Left="1632" Top="142" Width="74"/>
+<DisablePainted Valor="false"/>
+<Texto>telefone</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="57">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="56" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="147"/>
+<Ponto Left="1603" Top="147"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="58">
+<Bounds Height="16" Left="1632" Top="166" Width="67"/>
+<DisablePainted Valor="false"/>
+<Texto>funcao</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="59">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="58" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="171"/>
+<Ponto Left="1603" Top="171"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="60">
+<Bounds Height="16" Left="1632" Top="190" Width="107"/>
+<DisablePainted Valor="false"/>
+<Texto>especialidade</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="61">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="60" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="195"/>
+<Ponto Left="1603" Top="195"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="62">
+<Bounds Height="16" Left="1632" Top="214" Width="95"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_diaria</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="63">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="62" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="219"/>
+<Ponto Left="1603" Top="219"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="64">
+<Bounds Height="16" Left="1632" Top="238" Width="86"/>
+<DisablePainted Valor="false"/>
+<Texto>chave_pix</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="65">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="64" PontaB="4"/>
+<Pontos>
+<Ponto Left="1629" Top="243"/>
+<Ponto Left="1603" Top="243"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="66">
+<Bounds Height="16" Left="1632" Top="262" Width="85"/>
+<DisablePainted Valor="false"/>
+<Texto>disponivel</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="67">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="-1" PontaB="4"/>
+<Pontos>
+<Ponto Left="1631" Top="267"/>
+<Ponto Left="1603" Top="267"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="68">
+<Bounds Height="16" Left="1632" Top="286" Width="49"/>
+<DisablePainted Valor="false"/>
+<Texto>fixo</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="69">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="-1" PontaB="4"/>
+<Pontos>
+<Ponto Left="1631" Top="291"/>
+<Ponto Left="1603" Top="291"/>
+<Ponto Left="1603" Top="212"/>
+<Ponto Left="1577" Top="212"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="70">
+<Bounds Height="16" Left="105" Top="520" Width="83"/>
+<DisablePainted Valor="false"/>
+<Texto>id_cliente</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="true"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="71">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="70" PontaB="-1"/>
+<Pontos>
+<Ponto Left="185" Top="525"/>
+<Ponto Left="211" Top="525"/>
+<Ponto Left="211" Top="592"/>
+<Ponto Left="239" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="72">
+<Bounds Height="16" Left="128" Top="544" Width="60"/>
+<DisablePainted Valor="false"/>
+<Texto>nome</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="73">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="72" PontaB="-1"/>
+<Pontos>
+<Ponto Left="185" Top="549"/>
+<Ponto Left="211" Top="549"/>
+<Ponto Left="211" Top="592"/>
+<Ponto Left="239" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="74">
+<Bounds Height="16" Left="115" Top="568" Width="73"/>
+<DisablePainted Valor="false"/>
+<Texto>cpf (UK)</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="75">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="74" PontaB="-1"/>
+<Pontos>
+<Ponto Left="185" Top="573"/>
+<Ponto Left="211" Top="573"/>
+<Ponto Left="211" Top="592"/>
+<Ponto Left="239" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="76">
+<Bounds Height="16" Left="114" Top="592" Width="74"/>
+<DisablePainted Valor="false"/>
+<Texto>telefone</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="77">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="76" PontaB="-1"/>
+<Pontos>
+<Ponto Left="185" Top="597"/>
+<Ponto Left="211" Top="597"/>
+<Ponto Left="211" Top="592"/>
+<Ponto Left="239" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="78">
+<Bounds Height="16" Left="106" Top="616" Width="82"/>
+<DisablePainted Valor="false"/>
+<Texto>endereco</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="79">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="78" PontaB="-1"/>
+<Pontos>
+<Ponto Left="185" Top="621"/>
+<Ponto Left="211" Top="621"/>
+<Ponto Left="211" Top="592"/>
+<Ponto Left="239" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="80">
+<Bounds Height="16" Left="86" Top="640" Width="102"/>
+<DisablePainted Valor="false"/>
+<Texto>observacoes</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="81">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="80" PontaB="-1"/>
+<Pontos>
+<Ponto Left="185" Top="645"/>
+<Ponto Left="211" Top="645"/>
+<Ponto Left="211" Top="592"/>
+<Ponto Left="239" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="82">
+<Bounds Height="16" Left="619" Top="675" Width="71"/>
+<DisablePainted Valor="false"/>
+<Texto>id_obra</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="true"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="83">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="82" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="680"/>
+<Ponto Left="715" Top="680"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="84">
+<Bounds Height="16" Left="634" Top="699" Width="56"/>
+<DisablePainted Valor="false"/>
+<Texto>titulo</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="85">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="84" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="704"/>
+<Ponto Left="715" Top="704"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="86">
+<Bounds Height="16" Left="608" Top="723" Width="82"/>
+<DisablePainted Valor="false"/>
+<Texto>tipo_obra</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="87">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="86" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="728"/>
+<Ponto Left="715" Top="728"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="88">
+<Bounds Height="16" Left="575" Top="747" Width="115"/>
+<DisablePainted Valor="false"/>
+<Texto>endereco_obra</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="89">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="88" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="752"/>
+<Ponto Left="715" Top="752"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="90">
+<Bounds Height="16" Left="578" Top="771" Width="112"/>
+<DisablePainted Valor="false"/>
+<Texto>metragem_m2</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="91">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="90" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="776"/>
+<Ponto Left="715" Top="776"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="92">
+<Bounds Height="16" Left="555" Top="795" Width="135"/>
+<DisablePainted Valor="false"/>
+<Texto>exigencias_cliente</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="93">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="92" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="800"/>
+<Ponto Left="715" Top="800"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="94">
+<Bounds Height="16" Left="604" Top="819" Width="86"/>
+<DisablePainted Valor="false"/>
+<Texto>prioridade</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="95">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="94" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="824"/>
+<Ponto Left="715" Top="824"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="96">
+<Bounds Height="16" Left="602" Top="843" Width="88"/>
+<DisablePainted Valor="false"/>
+<Texto>fase_atual</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="97">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="96" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="848"/>
+<Ponto Left="715" Top="848"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="98">
+<Bounds Height="16" Left="596" Top="867" Width="94"/>
+<DisablePainted Valor="false"/>
+<Texto>pendencias</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="99">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="98" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="872"/>
+<Ponto Left="715" Top="872"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="100">
+<Bounds Height="16" Left="626" Top="891" Width="64"/>
+<DisablePainted Valor="false"/>
+<Texto>status</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="101">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="100" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="896"/>
+<Ponto Left="715" Top="896"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="102">
+<Bounds Height="16" Left="535" Top="915" Width="155"/>
+<DisablePainted Valor="false"/>
+<Texto>tempo_estimado_dias</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="103">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="102" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="920"/>
+<Ponto Left="715" Top="920"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="104">
+<Bounds Height="16" Left="566" Top="939" Width="124"/>
+<DisablePainted Valor="false"/>
+<Texto>tempo_real_dias</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="105">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="104" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="944"/>
+<Ponto Left="715" Top="944"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="106">
+<Bounds Height="16" Left="600" Top="963" Width="90"/>
+<DisablePainted Valor="false"/>
+<Texto>data_inicio</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="107">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="106" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="968"/>
+<Ponto Left="715" Top="968"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="108">
+<Bounds Height="16" Left="583" Top="987" Width="107"/>
+<DisablePainted Valor="false"/>
+<Texto>data_fim_real</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="109">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="108" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="992"/>
+<Ponto Left="715" Top="992"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="110">
+<Bounds Height="16" Left="488" Top="1011" Width="202"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_mao_de_obra_estimado</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="111">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="110" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="1016"/>
+<Ponto Left="715" Top="1016"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="112">
+<Bounds Height="16" Left="513" Top="1035" Width="177"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_materiais_estimado</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="113">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="112" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="1040"/>
+<Ponto Left="715" Top="1040"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="114">
+<Bounds Height="16" Left="540" Top="1059" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>orcamento_aprovado</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="115">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="114" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="1064"/>
+<Ponto Left="715" Top="1064"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="116">
+<Bounds Height="16" Left="543" Top="1083" Width="147"/>
+<DisablePainted Valor="false"/>
+<Texto>fornecedor_principal</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="117">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="116" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="1088"/>
+<Ponto Left="715" Top="1088"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="118">
+<Bounds Height="16" Left="521" Top="1107" Width="169"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_repassado_cliente</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="119">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="118" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="1112"/>
+<Ponto Left="715" Top="1112"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="120">
+<Bounds Height="16" Left="569" Top="1131" Width="121"/>
+<DisablePainted Valor="false"/>
+<Texto>custo_total_real</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="1"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="121">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="120" PontaB="-1"/>
+<Pontos>
+<Ponto Left="687" Top="1136"/>
+<Ponto Left="715" Top="1136"/>
+<Ponto Left="715" Top="613"/>
+<Ponto Left="759" Top="613"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="122">
+<Bounds Height="16" Left="1672" Top="480" Width="129"/>
+<DisablePainted Valor="false"/>
+<Texto>id_registro_diaria</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="true"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="123">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="122" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="485"/>
+<Ponto Left="1643" Top="485"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="124">
+<Bounds Height="16" Left="1672" Top="504" Width="140"/>
+<DisablePainted Valor="false"/>
+<Texto>data_inicio_periodo</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="125">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="124" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="509"/>
+<Ponto Left="1643" Top="509"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="126">
+<Bounds Height="16" Left="1672" Top="528" Width="128"/>
+<DisablePainted Valor="false"/>
+<Texto>data_fim_periodo</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="127">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="126" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="533"/>
+<Ponto Left="1643" Top="533"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="128">
+<Bounds Height="16" Left="1672" Top="552" Width="127"/>
+<DisablePainted Valor="false"/>
+<Texto>dias_trabalhados</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="129">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="128" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="557"/>
+<Ponto Left="1643" Top="557"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="130">
+<Bounds Height="16" Left="1672" Top="576" Width="150"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_diaria_aplicado</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="131">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="130" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="581"/>
+<Ponto Left="1643" Top="581"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="132">
+<Bounds Height="16" Left="1672" Top="600" Width="105"/>
+<DisablePainted Valor="false"/>
+<Texto>periodicidade</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="133">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="132" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="605"/>
+<Ponto Left="1643" Top="605"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="134">
+<Bounds Height="16" Left="1672" Top="624" Width="88"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_total</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="135">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="134" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="629"/>
+<Ponto Left="1643" Top="629"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="136">
+<Bounds Height="16" Left="1672" Top="648" Width="56"/>
+<DisablePainted Valor="false"/>
+<Texto>pago</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="137">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="136" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="653"/>
+<Ponto Left="1643" Top="653"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="138">
+<Bounds Height="16" Left="1672" Top="672" Width="124"/>
+<DisablePainted Valor="false"/>
+<Texto>data_pagamento</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="139">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="138" PontaB="13"/>
+<Pontos>
+<Ponto Left="1669" Top="677"/>
+<Ponto Left="1643" Top="677"/>
+<Ponto Left="1643" Top="592"/>
+<Ponto Left="1617" Top="592"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="140">
+<Bounds Height="16" Left="982" Top="930" Width="125"/>
+<DisablePainted Valor="false"/>
+<Texto>id_material_obra</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="true"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="141">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="140" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="935"/>
+<Ponto Left="953" Top="935"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="142">
+<Bounds Height="16" Left="982" Top="954" Width="117"/>
+<DisablePainted Valor="false"/>
+<Texto>descricao_item</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="143">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="142" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="959"/>
+<Ponto Left="953" Top="959"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="144">
+<Bounds Height="16" Left="982" Top="978" Width="91"/>
+<DisablePainted Valor="false"/>
+<Texto>quantidade</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="145">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="144" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="983"/>
+<Ponto Left="953" Top="983"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="146">
+<Bounds Height="16" Left="982" Top="1002" Width="122"/>
+<DisablePainted Valor="false"/>
+<Texto>unidade_medida</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="147">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="146" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1007"/>
+<Ponto Left="953" Top="1007"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="148">
+<Bounds Height="16" Left="982" Top="1026" Width="88"/>
+<DisablePainted Valor="false"/>
+<Texto>valor_total</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="149">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="148" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1031"/>
+<Ponto Left="953" Top="1031"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="150">
+<Bounds Height="16" Left="982" Top="1050" Width="130"/>
+<DisablePainted Valor="false"/>
+<Texto>nome_fornecedor</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="151">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="150" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1055"/>
+<Ponto Left="953" Top="1055"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="152">
+<Bounds Height="16" Left="982" Top="1074" Width="141"/>
+<DisablePainted Valor="false"/>
+<Texto>contato_fornecedor</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="true"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="0"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="153">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="152" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1079"/>
+<Ponto Left="953" Top="1079"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="154">
+<Bounds Height="16" Left="982" Top="1098" Width="112"/>
+<DisablePainted Valor="false"/>
+<Texto>comprado_por</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="155">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="154" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1103"/>
+<Ponto Left="953" Top="1103"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="156">
+<Bounds Height="16" Left="982" Top="1122" Width="104"/>
+<DisablePainted Valor="false"/>
+<Texto>data_compra</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="157">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="156" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1127"/>
+<Ponto Left="953" Top="1127"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Atributo ID="158">
+<Bounds Height="16" Left="982" Top="1146" Width="79"/>
+<DisablePainted Valor="false"/>
+<Texto>entregue</Texto>
+<Observacao/>
+<Dicionario/>
+<Fonte Estilo="1" Nome="Arial" Tamanho="12"/>
+<ForeColor Valor="28,40,51,255"/>
+<Ancorado Valor="false"/>
+<DirecaoFromInspector Valor="0"/>
+<Autosize Valor="true"/>
+<Identificador Valor="false"/>
+<Opcional Valor="false"/>
+<Multivalorado Valor="false"/>
+<CardMinFromString Valor="1"/>
+<CardMaxFromString Valor="n"/>
+<TipoAtributo Valor=""/>
+</Atributo>
+<Ligacao ID="159">
+<DisablePainted Valor="false"/>
+<Tag LinhaMestre="-1"/>
+<Dashed Valor="false"/>
+<Ancorado Valor="false"/>
+<TemSetaPontaA Valor="false"/>
+<TemSetaPontaB Valor="false"/>
+<SetaAberta Valor="true"/>
+<SetaLargura Valor="10"/>
+<Inteligente Valor="false"/>
+<ForeColor Valor="86,101,115,255"/>
+<Largura Valor="1"/>
+<Ligacoes PontaA="158" PontaB="7"/>
+<Pontos>
+<Ponto Left="979" Top="1151"/>
+<Ponto Left="953" Top="1151"/>
+<Ponto Left="953" Top="1047"/>
+<Ponto Left="927" Top="1047"/>
+</Pontos>
+</Ligacao>
+<Texto ID="160">
+<Bounds Height="145" Left="1380" Top="965" Width="455"/>
+<DisablePainted Valor="false"/>
+<Texto>LEGENDA (Notacao brModelo / Peter Chen)
+  - Retangulo: Entidade
+  - Losango: Relacionamento (1:N)
+  - Retangulo + Losango: Entidade Associativa REGISTRO_DIARIA (N:N)
+  - Bolinha preta: Atributo Identificador (Chave)
+  - Bolinha branca / tracejada: Atributo obrigatorio / opcional
+  - (UK): Valor unico  |  (min, max): Cardinalidade minima e maxima</Texto>
+<Observacao/>
+<Fonte Estilo="0" Nome="SansSerif" Tamanho="11"/>
+<ForeColor Valor="44,62,80,255"/>
+<Ancorado Valor="false"/>
+<Titulo/>
+<PaintTitulo Valor="false"/>
+<Alinhamento Valor="0"/>
+<CentrarVertical Valor="false"/>
+<Tipo Valor="2"/>
+<BackColor Valor="244,246,247,255"/>
+<Sombra Valor="false"/>
+<CorSombra Valor="51,51,51,255"/>
+<Gradiente Valor="false"/>
+<GradienteStartColor Valor="0,0,0,255"/>
+<GradienteEndColor Valor="204,204,204,255"/>
+<GradientePinteDetalhe Valor="true"/>
+<GradienteCorDetalhe Valor="102,102,102,255"/>
+<GDirecao Valor="0"/>
+<Alfa Valor="80"/>
+<Autosize Valor="false"/>
+<MovimentacaoManual Valor="false"/>
+</Texto>
+</DIAGRAMA>
